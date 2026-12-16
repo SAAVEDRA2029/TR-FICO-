@@ -1,0 +1,203 @@
+{
+  "corredor_rojo_2026": {
+    "rutas": [
+      "201",
+      "204",
+      "206",
+      "209"
+    ],
+    "pico_manana_hora": 6,
+    "pico_tarde_hora": 16,
+    "buses_eo_pico": 94.9,
+    "buses_oe_pico": 60.73,
+    "total_buses_h_pico": 154.72,
+    "por_hora": {
+      "6": {
+        "buses_eo": 94.9,
+        "buses_oe": 59.82,
+        "total": 154.72,
+        "multiplicador": 1.0
+      },
+      "7": {
+        "buses_eo": 56.84,
+        "buses_oe": 60.19,
+        "total": 117.03,
+        "multiplicador": 0.756
+      },
+      "8": {
+        "buses_eo": 36.68,
+        "buses_oe": 56.15,
+        "total": 92.83,
+        "multiplicador": 0.6
+      },
+      "9": {
+        "buses_eo": 35.89,
+        "buses_oe": 52.4,
+        "total": 88.29,
+        "multiplicador": 0.571
+      },
+      "10": {
+        "buses_eo": 39.73,
+        "buses_oe": 38.67,
+        "total": 78.4,
+        "multiplicador": 0.507
+      },
+      "11": {
+        "buses_eo": 41.81,
+        "buses_oe": 38.35,
+        "total": 80.16,
+        "multiplicador": 0.518
+      },
+      "12": {
+        "buses_eo": 44.46,
+        "buses_oe": 43.68,
+        "total": 88.14,
+        "multiplicador": 0.57
+      },
+      "13": {
+        "buses_eo": 46.81,
+        "buses_oe": 44.56,
+        "total": 91.37,
+        "multiplicador": 0.591
+      },
+      "14": {
+        "buses_eo": 49.12,
+        "buses_oe": 49.31,
+        "total": 98.43,
+        "multiplicador": 0.636
+      },
+      "15": {
+        "buses_eo": 58.9,
+        "buses_oe": 52.93,
+        "total": 111.83,
+        "multiplicador": 0.723
+      },
+      "16": {
+        "buses_eo": 67.99,
+        "buses_oe": 59.41,
+        "total": 127.4,
+        "multiplicador": 0.823
+      },
+      "17": {
+        "buses_eo": 56.25,
+        "buses_oe": 60.73,
+        "total": 116.98,
+        "multiplicador": 0.756
+      },
+      "18": {
+        "buses_eo": 40.05,
+        "buses_oe": 51.1,
+        "total": 91.15,
+        "multiplicador": 0.589
+      },
+      "19": {
+        "buses_eo": 33.75,
+        "buses_oe": 47.03,
+        "total": 80.78,
+        "multiplicador": 0.522
+      },
+      "20": {
+        "buses_eo": 24.59,
+        "buses_oe": 37.61,
+        "total": 62.2,
+        "multiplicador": 0.402
+      },
+      "21": {
+        "buses_eo": 16.57,
+        "buses_oe": 22.55,
+        "total": 39.12,
+        "multiplicador": 0.253
+      }
+    }
+  },
+  "la_molina_p09_mayo2026": {
+    "estacion": "P09 - Av. La Molina (mayo 2026)",
+    "horas_observadas": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "pico_ns_vph": 1889,
+    "pico_sn_vph": 2605,
+    "conteos_por_sentido_hora": [
+      {
+        "SENTIDO": "NS",
+        "HORA2": 6,
+        "n_cuartos": 2,
+        "vol": 601,
+        "vph_est": 1202.0
+      },
+      {
+        "SENTIDO": "NS",
+        "HORA2": 7,
+        "n_cuartos": 4,
+        "vol": 1889,
+        "vph_est": 1889.0
+      },
+      {
+        "SENTIDO": "NS",
+        "HORA2": 8,
+        "n_cuartos": 4,
+        "vol": 1237,
+        "vph_est": 1237.0
+      },
+      {
+        "SENTIDO": "NS",
+        "HORA2": 9,
+        "n_cuartos": 4,
+        "vol": 1542,
+        "vph_est": 1542.0
+      },
+      {
+        "SENTIDO": "NS",
+        "HORA2": 10,
+        "n_cuartos": 2,
+        "vol": 748,
+        "vph_est": 1496.0
+      },
+      {
+        "SENTIDO": "SN",
+        "HORA2": 6,
+        "n_cuartos": 2,
+        "vol": 1194,
+        "vph_est": 2388.0
+      },
+      {
+        "SENTIDO": "SN",
+        "HORA2": 7,
+        "n_cuartos": 4,
+        "vol": 2605,
+        "vph_est": 2605.0
+      },
+      {
+        "SENTIDO": "SN",
+        "HORA2": 8,
+        "n_cuartos": 4,
+        "vol": 2337,
+        "vph_est": 2337.0
+      },
+      {
+        "SENTIDO": "SN",
+        "HORA2": 9,
+        "n_cuartos": 4,
+        "vol": 1890,
+        "vph_est": 1890.0
+      },
+      {
+        "SENTIDO": "SN",
+        "HORA2": 10,
+        "n_cuartos": 2,
+        "vol": 850,
+        "vph_est": 1700.0
+      }
+    ],
+    "composicion_real": {
+      "auto": 0.8423,
+      "transporte_publico": 0.0531,
+      "carga": 0.0387,
+      "moto": 0.0659
+    }
+  }
+}

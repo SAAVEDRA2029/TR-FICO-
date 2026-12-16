@@ -1,0 +1,42 @@
+PROYECTO: SEMAFORO INTELIGENTE - Av. Javier Prado Este con Av. La Molina
+Grupo 1 - Maquinas de Aprendizaje (UNALM)
+Articulo base: Chen, Chen y Hsiung (2016), red neuronal + algoritmo genetico
+Datos: Lavarello (2026), tesis PUCP, conteo con dron del 9 set 2025
+=======================================================================
+
+QUE HAY EN CADA CARPETA
+
+  red\
+    red_cruce.net.xml.gz      Red del cruce, corregida (carriles y giros reales)
+    edificios.poly.xml.gz     Edificios (solo decoracion)
+    correccion\               Como se corrigio la red y la red original de OSM
+
+  escenario_original\         Escenario del OSM Web Wizard (trafico aleatorio)
+
+  proyecto\                   Archivos que crea semaforo_inteligente.py
+    demanda.rou.xml           Flujos Poisson con los datos de Lavarello
+    detectores.det.xml        Sensores (conteo y cola)
+    semaforo_actual_200s      Escenario A: semaforo actual (200 s, 3 fases)
+    semaforo_webster_160s     Escenario B: Webster de la tesis (160 s)
+    conteos.csv               10 dias simulados, cada 10 min (para entrenar)
+    modelo_bpnn.npz           Red neuronal ya entrenada
+    resultados_A_B_C.csv      Se crea al evaluar
+    salidas\                  Salidas de SUMO (se pueden borrar)
+
+ARCHIVOS PRINCIPALES
+
+  semaforo_inteligente.py         Codigo del proyecto
+  control_semaforo.py             Ver fases y cambiar tiempos del semaforo
+  abrir_escenario_original.bat    Doble clic: escenario original en SUMO
+  abrir_escenario_proyecto.bat    Doble clic: escenario A desde las 7:00
+
+ESTADO: preparar, recolectar y entrenar YA ESTAN HECHOS.
+FALTA SOLO EVALUAR (cmd en esta carpeta, unos 15 min):
+
+  py semaforo_inteligente.py evaluar --semillas 10
+
+Para repetir todo desde cero:
+  py semaforo_inteligente.py preparar
+  py semaforo_inteligente.py recolectar
+  py semaforo_inteligente.py entrenar
+  py semaforo_inteligente.py evaluar --semillas 10

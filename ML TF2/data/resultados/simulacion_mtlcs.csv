@@ -1,0 +1,7 @@
+tiempo_s,modo,gt_ew_s,gt_ns_s,flujo_oeste_a_este,flujo_este_a_oeste,flujo_norte_a_sur,flujo_sur_a_norte
+600,mtlcs,62.84,45.16,269,248,158,160
+1200,mtlcs,64.07,43.93,336,311,146,148
+1800,mtlcs,69.57,38.43,314,289,150,147
+2400,mtlcs,66.95,41.05,302,326,143,141
+3000,mtlcs,68.84,39.16,243,258,144,141
+3600,mtlcs,69.52,38.48,280,285,159,142

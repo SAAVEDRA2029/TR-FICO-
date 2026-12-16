@@ -1,0 +1,7 @@
+tiempo_s,modo,gt_ew_s,gt_ns_s,flujo_oeste_a_este,flujo_este_a_oeste,flujo_norte_a_sur,flujo_sur_a_norte
+600,fijo,64.0,44.0,269,248,158,160
+1200,fijo,64.0,44.0,317,308,171,172
+1800,fijo,64.0,44.0,302,289,174,171
+2400,fijo,64.0,44.0,313,290,169,163
+3000,fijo,64.0,44.0,271,270,176,171
+3600,fijo,64.0,44.0,299,243,177,168

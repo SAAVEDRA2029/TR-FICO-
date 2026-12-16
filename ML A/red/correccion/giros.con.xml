@@ -1,0 +1,41 @@
+<connections>
+    <!-- Acceso Sur (suben por La Molina): 3 carriles pueden girar a la izquierda -->
+    <delete from="437647283#2" to="279893880#1"/>
+    <delete from="437647283#2" to="321728924#1"/>
+    <delete from="437647283#2" to="331007841#1"/>
+    <delete from="437647283#2" to="321738261#0"/>
+    <connection from="437647283#2" to="279893880#1" fromLane="0" toLane="0"/>
+    <connection from="437647283#2" to="321728924#1" fromLane="0" toLane="0"/>
+    <connection from="437647283#2" to="321728924#1" fromLane="1" toLane="1"/>
+    <connection from="437647283#2" to="321728924#1" fromLane="2" toLane="1"/>
+    <connection from="437647283#2" to="331007841#1" fromLane="2" toLane="0"/>
+    <connection from="437647283#2" to="331007841#1" fromLane="3" toLane="1"/>
+    <connection from="437647283#2" to="331007841#1" fromLane="4" toLane="2"/>
+    <connection from="437647283#2" to="321738261#0" fromLane="4" toLane="2"/>
+    <!-- Acceso Este (Javier Prado hacia el oeste) -->
+    <delete from="437648816#3" to="321728924#1"/>
+    <delete from="437648816#3" to="331007841#1"/>
+    <delete from="437648816#3" to="321738261#0"/>
+    <delete from="437648816#3" to="279893880#1"/>
+    <connection from="437648816#3" to="321728924#1" fromLane="0" toLane="0"/>
+    <connection from="437648816#3" to="331007841#1" fromLane="0" toLane="0"/>
+    <connection from="437648816#3" to="331007841#1" fromLane="1" toLane="1"/>
+    <connection from="437648816#3" to="331007841#1" fromLane="2" toLane="2"/>
+    <connection from="437648816#3" to="321738261#0" fromLane="2" toLane="2"/>
+    <connection from="437648816#3" to="279893880#1" fromLane="2" toLane="2"/>
+    <!-- Acceso Oeste (Javier Prado hacia el este) -->
+    <delete from="334367792#0" to="321738261#0"/>
+    <delete from="334367792#0" to="279893880#1"/>
+    <delete from="334367792#0" to="321728924#1"/>
+    <delete from="334367792#0" to="331007841#1"/>
+    <connection from="334367792#0" to="321738261#0" fromLane="0" toLane="0"/>
+    <connection from="334367792#0" to="279893880#1" fromLane="0" toLane="0"/>
+    <connection from="334367792#0" to="279893880#1" fromLane="1" toLane="1"/>
+    <connection from="334367792#0" to="279893880#1" fromLane="2" toLane="2"/>
+    <connection from="334367792#0" to="321728924#1" fromLane="2" toLane="1"/>
+    <connection from="334367792#0" to="331007841#1" fromLane="2" toLane="2"/>
+    <!-- Dar acceso a los carriles nuevos -->
+    <connection from="437647283#1" to="437647283#2" fromLane="3" toLane="4"/>
+    <connection from="437648816#2" to="437648816#3" fromLane="1" toLane="2"/>
+    <connection from="279893880#1" to="279893880#2" fromLane="2" toLane="1"/>
+</connections>

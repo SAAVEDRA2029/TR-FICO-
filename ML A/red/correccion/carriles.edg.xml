@@ -1,0 +1,7 @@
+<edges>
+    <!-- Lavarello (2026): acceso Sur 5 carriles, Este 3, Oeste 3-4 -->
+    <edge id="437647283#2" numLanes="5"/>
+    <edge id="334367792#0" numLanes="3"/>
+    <edge id="437648816#3" numLanes="3"/>
+    <edge id="279893880#1" numLanes="3"/>
+</edges>

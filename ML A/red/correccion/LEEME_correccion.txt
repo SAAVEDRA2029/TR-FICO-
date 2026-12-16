@@ -1,0 +1,9 @@
+Corrección de la red (pedido del profesor: carriles y giros)
+Basada en Lavarello (2026), Anexo A.
+
+- Acceso sur de Av. La Molina: 5 carriles (antes 4); 3 carriles giran a la izquierda (antes 1).
+- Javier Prado, ambos sentidos: 3 carriles al llegar al cruce (antes 2).
+- Se quitaron giros que no corresponden a la realidad.
+
+Comando usado (por si hay que repetirlo):
+netconvert -s red_osm_original.net.xml.gz -e carriles.edg.xml -x giros.con.xml --tls.rebuild -o ..\red_cruce.net.xml.gz

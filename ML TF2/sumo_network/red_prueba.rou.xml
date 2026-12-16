@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <!-- Escenario activo: hora_punta (duracion=3600s) -->
+    <vTypeDistribution id="flota_mixta">
+        <vType id="auto" probability="0.842" length="4.5" maxSpeed="16.67" accel="2.6" decel="4.5" vClass="passenger" guiShape="passenger" color="235,235,235"/>
+        <vType id="bus" probability="0.053" length="11.0" maxSpeed="12.5" accel="1.2" decel="3.5" vClass="bus" guiShape="bus" color="220,30,30" laneChangeModel="LC2013" lcKeepRight="100.0" lcStrategic="2.0"/>
+        <vType id="carga" probability="0.039" length="8.5" maxSpeed="11.5" accel="1.4" decel="3.5" vClass="truck" guiShape="truck" color="245,165,30" lcKeepRight="20.0"/>
+        <vType id="moto" probability="0.066" length="2.2" maxSpeed="16.67" accel="3.2" decel="5.0" vClass="motorcycle" guiShape="motorcycle" color="40,140,255"/>
+    </vTypeDistribution>
+    <route id="r_ew_recto" edges="W_ext_to_E E_to_C C_to_A A_to_B B_to_D D_to_E_ext"/>
+    <route id="r_ew_izq" edges="W_ext_to_E E_to_C C_to_A A_to_A_N"/>
+    <route id="r_ew_der" edges="W_ext_to_E E_to_C C_to_A A_to_A_S"/>
+    <route id="r_we_recto" edges="E_ext_to_D D_to_B B_to_A A_to_C C_to_E E_to_W_ext"/>
+    <route id="r_we_izq" edges="E_ext_to_D D_to_B B_to_A A_to_A_S"/>
+    <route id="r_we_der" edges="E_ext_to_D D_to_B B_to_A A_to_A_N"/>
+    <route id="r_ns_recto" edges="A_N_to_A A_to_A_S"/>
+    <route id="r_ns_izq" edges="A_N_to_A A_to_B B_to_D D_to_E_ext"/>
+    <route id="r_ns_der" edges="A_N_to_A A_to_C C_to_E E_to_W_ext"/>
+    <route id="r_sn_recto" edges="A_S_to_A A_to_A_N"/>
+    <route id="r_sn_izq" edges="A_S_to_A A_to_C C_to_E E_to_W_ext"/>
+    <route id="r_sn_der" edges="A_S_to_A A_to_B B_to_D D_to_E_ext"/>
+    <route id="r_E_ns" edges="E_N_to_E E_to_E_S"/>
+    <route id="r_E_sn" edges="E_S_to_E E_to_E_N"/>
+    <route id="r_C_ns" edges="C_N_to_C C_to_C_S"/>
+    <route id="r_C_sn" edges="C_S_to_C C_to_C_N"/>
+    <route id="r_B_ns" edges="B_N_to_B B_to_B_S"/>
+    <route id="r_B_sn" edges="B_S_to_B B_to_B_N"/>
+    <route id="r_D_ns" edges="D_N_to_D D_to_D_S"/>
+    <route id="r_D_sn" edges="D_S_to_D D_to_D_N"/>
+    <flow id="f_ew_recto_base" type="flota_mixta" route="r_ew_recto" begin="0" end="3600" vehsPerHour="1593.48" departLane="best" departSpeed="max"/>
+    <flow id="f_ew_izquierda_base" type="flota_mixta" route="r_ew_izq" begin="0" end="3600" vehsPerHour="37.94" departLane="best" departSpeed="max"/>
+    <flow id="f_ew_derecha_base" type="flota_mixta" route="r_ew_der" begin="0" end="3600" vehsPerHour="265.58" departLane="best" departSpeed="max"/>
+    <flow id="f_we_recto_base" type="flota_mixta" route="r_we_recto" begin="0" end="3600" vehsPerHour="1260.00" departLane="best" departSpeed="max"/>
+    <flow id="f_we_izquierda_base" type="flota_mixta" route="r_we_izq" begin="0" end="3600" vehsPerHour="30.00" departLane="best" departSpeed="max"/>
+    <flow id="f_we_derecha_base" type="flota_mixta" route="r_we_der" begin="0" end="3600" vehsPerHour="210.00" departLane="best" departSpeed="max"/>
+    <flow id="f_ns_recto_base" type="flota_mixta" route="r_ns_recto" begin="0" end="3600" vehsPerHour="612.00" departLane="best" departSpeed="max"/>
+    <flow id="f_ns_izquierda_base" type="flota_mixta" route="r_ns_izq" begin="0" end="3600" vehsPerHour="51.00" departLane="best" departSpeed="max"/>
+    <flow id="f_ns_derecha_base" type="flota_mixta" route="r_ns_der" begin="0" end="3600" vehsPerHour="187.00" departLane="best" departSpeed="max"/>
+    <flow id="f_sn_recto_base" type="flota_mixta" route="r_sn_recto" begin="0" end="3600" vehsPerHour="843.84" departLane="best" departSpeed="max"/>
+    <flow id="f_sn_izquierda_base" type="flota_mixta" route="r_sn_izq" begin="0" end="3600" vehsPerHour="70.32" departLane="best" departSpeed="max"/>
+    <flow id="f_sn_derecha_base" type="flota_mixta" route="r_sn_der" begin="0" end="3600" vehsPerHour="257.84" departLane="best" departSpeed="max"/>
+    <flow id="f_E_ns_base" type="flota_mixta" route="r_E_ns" begin="0" end="3600" vehsPerHour="190.00" departLane="best"/>
+    <flow id="f_E_sn_base" type="flota_mixta" route="r_E_sn" begin="0" end="3600" vehsPerHour="190.00" departLane="best"/>
+    <flow id="f_C_ns_base" type="flota_mixta" route="r_C_ns" begin="0" end="3600" vehsPerHour="220.00" departLane="best"/>
+    <flow id="f_C_sn_base" type="flota_mixta" route="r_C_sn" begin="0" end="3600" vehsPerHour="220.00" departLane="best"/>
+    <flow id="f_B_ns_base" type="flota_mixta" route="r_B_ns" begin="0" end="3600" vehsPerHour="220.00" departLane="best"/>
+    <flow id="f_B_sn_base" type="flota_mixta" route="r_B_sn" begin="0" end="3600" vehsPerHour="220.00" departLane="best"/>
+    <flow id="f_D_ns_base" type="flota_mixta" route="r_D_ns" begin="0" end="3600" vehsPerHour="190.00" departLane="best"/>
+    <flow id="f_D_sn_base" type="flota_mixta" route="r_D_sn" begin="0" end="3600" vehsPerHour="190.00" departLane="best"/>
+</routes>

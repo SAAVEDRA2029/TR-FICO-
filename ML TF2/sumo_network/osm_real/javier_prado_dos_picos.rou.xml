@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <!-- Flota mixta general (autos, carga y motos) -->
+    <vTypeDistribution id="flota_general">
+        <vType id="auto" probability="0.8891" length="4.5" maxSpeed="16.67" accel="2.6" decel="4.5" vClass="passenger" guiShape="passenger" color="235,235,235"/>
+        <vType id="carga" probability="0.0412" length="8.5" maxSpeed="11.5" accel="1.4" decel="3.5" vClass="truck" guiShape="truck" color="245,165,30" lcKeepRight="20.0"/>
+        <vType id="moto" probability="0.0697" length="2.2" maxSpeed="16.67" accel="3.2" decel="5.0" vClass="motorcycle" guiShape="motorcycle" color="40,140,255"/>
+    </vTypeDistribution>
+    <vType id="bus_corredor_rojo" length="11.0" maxSpeed="12.5" accel="1.2" decel="3.5" vClass="bus" guiShape="bus" color="220,30,30" laneChangeModel="LC2013" lcKeepRight="100.0" lcStrategic="2.0"/>
+    <route id="r_jp_oe" edges="28707150#0 28707150#1 28707150#2 28707150#3 28707150#4 28707150#5 28707150#6 28707150#7 28707150#8 28707150#9-AddedOnRampEdge 28707150#9 1148264335 621791089#0 621791089#1 621791093#0 621791093#1 621791093#2 621791093#3 621791093#4 621791093#5 621791093#6 621791093#7 621791093#8 621791093#9 1290849748#0 1290849748#1 1183810724#0 1183810724#1 1183810724#2 1183810724#3 282567279#0 282567279#1 282567279#2 282567279#3 282567279#4 282567279#5 282567279#6 334367792#0 334367792#1 279893880#0 279893880#1 279893880#2 279893880#3 437648817#0 437648817#1 437648817#2 437648817#3 437648817#4 437648817#5 437648817#6 437648817#7 437648817#8 437648817#9 437648817#10 437648817#11 437648817#12 437648817#13 437648817#14 437648817#15 437648817#16 437648817#17 437648817#18 437648817#19 437648817#20 327850717#0 327850717#1 327850717#2 327850717#3 327850717#4 327850717#5 327850717#6 1343410104#0 1343410103 327850911#0 327850911#1"/>
+    <route id="r_jp_eo" edges="28707173#0 28707173#1 28707173#2 28707173#3 1343410100 1343410097#1 1343048500#0 1343048500#1 1343048500#2 1343048500#3 1343048500#4 1343048500#5 1343048500#6 1343048500#7 1343048500#8 1343048500#9 1343339920#0 1343339920#1 1343339920#2 1343339920#3 1343339920#4 1343339920#5 1343339920#6 1343339920#7 1343339920#8 1343339920#9 1343339920#9-AddedOffRampEdge 437648816#0 437648816#1 437648816#2 437648816#3 437648816#4 331007841#0 331007841#1 331007841#1-AddedOffRampEdge 143917136 39318068#1-AddedOnRampEdge 39318068#1 1148270268 279893869#0 279893869#1 279893869#2 279893869#3 279893869#4 279893869#5 279893869#6 279893869#7 279893869#8 279893869#9 1290849747#0 1290849747#1 1290849747#2 1290849747#3 1290849747#4 1290849747#5 1290849747#6 1290849747#7 1290849747#8 1290849746 282567281#0 282567281#1 282567281#2 282567281#3 282567281#4 282567281#5 621791091 621791092#0 621791092#0-AddedOffRampEdge 621791092#1 621791092#2 621791092#3 621791092#4 621791092#5 621791092#6 621791092#7 621791092#8"/>
+    <route id="r_E_ns" edges="1343270404#3 1290849747#7"/>
+    <route id="r_C_sn" edges="88161175#3 282567282#0"/>
+    <route id="r_C_ns" edges="282567283#19 88160954#4"/>
+    <route id="r_A_sn" edges="437647283#3 321728924#0"/>
+    <route id="r_A_ns" edges="279893873#1 321738261#0"/>
+    <route id="r_B_sn" edges="428089794#8 428089794#9"/>
+    <route id="r_B_ns" edges="864006104#12 864006104#13"/>
+    <route id="r_D_sn" edges="1343410099 1408729843"/>
+    <route id="r_D_ns" edges="1343410098 1408729842"/>
+    <flow id="f_cr_oe_h06" type="bus_corredor_rojo" route="r_jp_oe" begin="0" end="3600" vehsPerHour="59.82" departLane="0" departSpeed="max"/>
+    <flow id="f_cr_eo_h06" type="bus_corredor_rojo" route="r_jp_eo" begin="0" end="3600" vehsPerHour="94.90" departLane="0" departSpeed="max"/>
+    <flow id="f_jp_oe_h06" type="flota_general" route="r_jp_oe" begin="0" end="3600" vehsPerHour="1897.00" departLane="best" departSpeed="max"/>
+    <flow id="f_jp_eo_h06" type="flota_general" route="r_jp_eo" begin="0" end="3600" vehsPerHour="1500.00" departLane="best" departSpeed="max"/>
+    <flow id="f_E_ns_h06" type="flota_general" route="r_E_ns" begin="0" end="3600" vehsPerHour="467.53" departLane="best"/>
+    <flow id="f_C_sn_h06" type="flota_general" route="r_C_sn" begin="0" end="3600" vehsPerHour="761.96" departLane="best"/>
+    <flow id="f_C_ns_h06" type="flota_general" route="r_C_ns" begin="0" end="3600" vehsPerHour="552.53" departLane="best"/>
+    <flow id="f_A_sn_h06" type="flota_general" route="r_A_sn" begin="0" end="3600" vehsPerHour="1172.25" departLane="best"/>
+    <flow id="f_A_ns_h06" type="flota_general" route="r_A_ns" begin="0" end="3600" vehsPerHour="850.05" departLane="best"/>
+    <flow id="f_B_sn_h06" type="flota_general" route="r_B_sn" begin="0" end="3600" vehsPerHour="586.12" departLane="best"/>
+    <flow id="f_B_ns_h06" type="flota_general" route="r_B_ns" begin="0" end="3600" vehsPerHour="425.03" departLane="best"/>
+    <flow id="f_D_sn_h06" type="flota_general" route="r_D_sn" begin="0" end="3600" vehsPerHour="527.51" departLane="best"/>
+    <flow id="f_D_ns_h06" type="flota_general" route="r_D_ns" begin="0" end="3600" vehsPerHour="382.52" departLane="best"/>
+    <flow id="f_cr_oe_h07" type="bus_corredor_rojo" route="r_jp_oe" begin="3600" end="7200" vehsPerHour="60.19" departLane="0" departSpeed="max"/>
+    <flow id="f_cr_eo_h07" type="bus_corredor_rojo" route="r_jp_eo" begin="3600" end="7200" vehsPerHour="56.84" departLane="0" departSpeed="max"/>
+    <flow id="f_jp_oe_h07" type="flota_general" route="r_jp_oe" begin="3600" end="7200" vehsPerHour="1434.13" departLane="best" departSpeed="max"/>
+    <flow id="f_jp_eo_h07" type="flota_general" route="r_jp_eo" begin="3600" end="7200" vehsPerHour="1134.00" departLane="best" departSpeed="max"/>
+    <flow id="f_E_ns_h07" type="flota_general" route="r_E_ns" begin="3600" end="7200" vehsPerHour="353.45" departLane="best"/>
+    <flow id="f_C_sn_h07" type="flota_general" route="r_C_sn" begin="3600" end="7200" vehsPerHour="576.04" departLane="best"/>
+    <flow id="f_C_ns_h07" type="flota_general" route="r_C_ns" begin="3600" end="7200" vehsPerHour="417.71" departLane="best"/>
+    <flow id="f_A_sn_h07" type="flota_general" route="r_A_sn" begin="3600" end="7200" vehsPerHour="886.22" departLane="best"/>
+    <flow id="f_A_ns_h07" type="flota_general" route="r_A_ns" begin="3600" end="7200" vehsPerHour="642.64" departLane="best"/>
+    <flow id="f_B_sn_h07" type="flota_general" route="r_B_sn" begin="3600" end="7200" vehsPerHour="443.11" departLane="best"/>
+    <flow id="f_B_ns_h07" type="flota_general" route="r_B_ns" begin="3600" end="7200" vehsPerHour="321.32" departLane="best"/>
+    <flow id="f_D_sn_h07" type="flota_general" route="r_D_sn" begin="3600" end="7200" vehsPerHour="398.80" departLane="best"/>
+    <flow id="f_D_ns_h07" type="flota_general" route="r_D_ns" begin="3600" end="7200" vehsPerHour="289.19" departLane="best"/>
+    <flow id="f_cr_oe_h08" type="bus_corredor_rojo" route="r_jp_oe" begin="7200" end="10800" vehsPerHour="56.15" departLane="0" departSpeed="max"/>
+    <flow id="f_cr_eo_h08" type="bus_corredor_rojo" route="r_jp_eo" begin="7200" end="10800" vehsPerHour="36.68" departLane="0" departSpeed="max"/>
+    <flow id="f_jp_oe_h08" type="flota_general" route="r_jp_oe" begin="7200" end="10800" vehsPerHour="1138.20" departLane="best" departSpeed="max"/>
+    <flow id="f_jp_eo_h08" type="flota_general" route="r_jp_eo" begin="7200" end="10800" vehsPerHour="900.00" departLane="best" departSpeed="max"/>
+    <flow id="f_E_ns_h08" type="flota_general" route="r_E_ns" begin="7200" end="10800" vehsPerHour="280.52" departLane="best"/>
+    <flow id="f_C_sn_h08" type="flota_general" route="r_C_sn" begin="7200" end="10800" vehsPerHour="457.18" departLane="best"/>
+    <flow id="f_C_ns_h08" type="flota_general" route="r_C_ns" begin="7200" end="10800" vehsPerHour="331.52" departLane="best"/>
+    <flow id="f_A_sn_h08" type="flota_general" route="r_A_sn" begin="7200" end="10800" vehsPerHour="703.35" departLane="best"/>
+    <flow id="f_A_ns_h08" type="flota_general" route="r_A_ns" begin="7200" end="10800" vehsPerHour="510.03" departLane="best"/>
+    <flow id="f_B_sn_h08" type="flota_general" route="r_B_sn" begin="7200" end="10800" vehsPerHour="351.68" departLane="best"/>
+    <flow id="f_B_ns_h08" type="flota_general" route="r_B_ns" begin="7200" end="10800" vehsPerHour="255.01" departLane="best"/>
+    <flow id="f_D_sn_h08" type="flota_general" route="r_D_sn" begin="7200" end="10800" vehsPerHour="316.51" departLane="best"/>
+    <flow id="f_D_ns_h08" type="flota_general" route="r_D_ns" begin="7200" end="10800" vehsPerHour="229.51" departLane="best"/>
+    <flow id="f_cr_oe_h09" type="bus_corredor_rojo" route="r_jp_oe" begin="10800" end="14400" vehsPerHour="52.40" departLane="0" departSpeed="max"/>
+    <flow id="f_cr_eo_h09" type="bus_corredor_rojo" route="r_jp_eo" begin="10800" end="14400" vehsPerHour="35.89" departLane="0" departSpeed="max"/>
+    <flow id="f_jp_oe_h09" type="flota_general" route="r_jp_oe" begin="10800" end="14400" vehsPerHour="1083.19" departLane="best" departSpeed="max"/>
+    <flow id="f_jp_eo_h09" type="flota_general" route="r_jp_eo" begin="10800" end="14400" vehsPerHour="856.50" departLane="best" departSpeed="max"/>
+    <flow id="f_E_ns_h09" type="flota_general" route="r_E_ns" begin="10800" end="14400" vehsPerHour="266.96" departLane="best"/>
+    <flow id="f_C_sn_h09" type="flota_general" route="r_C_sn" begin="10800" end="14400" vehsPerHour="435.08" departLane="best"/>
+    <flow id="f_C_ns_h09" type="flota_general" route="r_C_ns" begin="10800" end="14400" vehsPerHour="315.50" departLane="best"/>
+    <flow id="f_A_sn_h09" type="flota_general" route="r_A_sn" begin="10800" end="14400" vehsPerHour="669.35" departLane="best"/>
+    <flow id="f_A_ns_h09" type="flota_general" route="r_A_ns" begin="10800" end="14400" vehsPerHour="485.38" departLane="best"/>
+    <flow id="f_B_sn_h09" type="flota_general" route="r_B_sn" begin="10800" end="14400" vehsPerHour="334.68" departLane="best"/>
+    <flow id="f_B_ns_h09" type="flota_general" route="r_B_ns" begin="10800" end="14400" vehsPerHour="242.69" departLane="best"/>
+    <flow id="f_D_sn_h09" type="flota_general" route="r_D_sn" begin="10800" end="14400" vehsPerHour="301.21" departLane="best"/>
+    <flow id="f_D_ns_h09" type="flota_general" route="r_D_ns" begin="10800" end="14400" vehsPerHour="218.42" departLane="best"/>
+    <flow id="f_cr_oe_h10" type="bus_corredor_rojo" route="r_jp_oe" begin="14400" end="18000" vehsPerHour="38.67" departLane="0" departSpeed="max"/>
+    <flow id="f_cr_eo_h10" type="bus_corredor_rojo" route="r_jp_eo" begin="14400" end="18000" vehsPerHour="39.73" departLane="0" departSpeed="max"/>
+    <flow id="f_jp_oe_h10" type="flota_general" route="r_jp_oe" begin="14400" end="18000" vehsPerHour="961.78" departLane="best" departSpeed="max"/>
+    <flow id="f_jp_eo_h10" type="flota_general" route="r_jp_eo" begin="14400" end="18000" vehsPerHour="760.50" departLane="best" departSpeed="max"/>
+    <flow id="f_E_ns_h10" type="flota_general" route="r_E_ns" begin="14400" end="18000" vehsPerHour="237.04" departLane="best"/>
+    <flow id="f_C_sn_h10" type="flota_general" route="r_C_sn" begin="14400" end="18000" vehsPerHour="386.31" departLane="best"/>
+    <flow id="f_C_ns_h10" type="flota_general" route="r_C_ns" begin="14400" end="18000" vehsPerHour="280.13" departLane="best"/>
+    <flow id="f_A_sn_h10" type="flota_general" route="r_A_sn" begin="14400" end="18000" vehsPerHour="594.33" departLane="best"/>
+    <flow id="f_A_ns_h10" type="flota_general" route="r_A_ns" begin="14400" end="18000" vehsPerHour="430.98" departLane="best"/>
+    <flow id="f_B_sn_h10" type="flota_general" route="r_B_sn" begin="14400" end="18000" vehsPerHour="297.17" departLane="best"/>
+    <flow id="f_B_ns_h10" type="flota_general" route="r_B_ns" begin="14400" end="18000" vehsPerHour="215.49" departLane="best"/>
+    <flow id="f_D_sn_h10" type="flota_general" route="r_D_sn" begin="14400" end="18000" vehsPerHour="267.45" departLane="best"/>
+    <flow id="f_D_ns_h10" type="flota_general" route="r_D_ns" begin="14400" end="18000" vehsPerHour="193.94" departLane="best"/>
+    <flow id="f_cr_oe_h11" type="bus_corredor_rojo" route="r_jp_oe" begin="18000" end="21600" vehsPerHour="38.35" departLane="0" departSpeed="max"/>
+    <flow id="f_cr_eo_h11" type="bus_corredor_rojo" route="r_jp_eo" begin="18000" end="21600" vehsPerHour="41.81" departLane="0" departSpeed="max"/>
+    <flow id="f_jp_oe_h11" type="flota_general" route="r_jp_oe" begin="18000" end="21600" vehsPerHour="982.65" departLane="best" departSpeed="max"/>
+    <flow id="f_jp_eo_h11" type="flota_general" route="r_jp_eo" begin="18000" end="21600" vehsPerHour="777.00" departLane="best" departSpeed="max"/>
+    <flow id="f_E_ns_h11" type="flota_general" route="r_E_ns" begin="18000" end="21600" vehsPerHour="242.18" departLane="best"/>
+    <flow id="f_C_sn_h11" type="flota_general" route="r_C_sn" begin="18000" end="21600" vehsPerHour="394.70" departLane="best"/>
+    <flow id="f_C_ns_h11" type="flota_general" route="r_C_ns" begin="18000" end="21600" vehsPerHour="286.21" departLane="best"/>
+    <flow id="f_A_sn_h11" type="flota_general" route="r_A_sn" begin="18000" end="21600" vehsPerHour="607.23" departLane="best"/>
+    <flow id="f_A_ns_h11" type="flota_general" route="r_A_ns" begin="18000" end="21600" vehsPerHour="440.33" departLane="best"/>
+    <flow id="f_B_sn_h11" type="flota_general" route="r_B_sn" begin="18000" end="21600" vehsPerHour="303.61" departLane="best"/>
+    <flow id="f_B_ns_h11" type="flota_general" route="r_B_ns" begin="18000" end="21600" vehsPerHour="220.16" departLane="best"/>
+    <flow id="f_D_sn_h11" type="flota_general" route="r_D_sn" begin="18000" end="21600" vehsPerHour="273.25" departLane="best"/>
+    <flow id="f_D_ns_h11" type="flota_general" route="r_D_ns" begin="18000" end="21600" vehsPerHour="198.15" departLane="best"/>
+    <flow id="f_cr_oe_h12" type="bus_corredor_rojo" route="r_jp_oe" begin="21600" end="25200" vehsPerHour="43.68" departLane="0" departSpeed="max"/>
+    <flow id="f_cr_eo_h12" type="bus_corredor_rojo" route="r_jp_eo" begin="21600" end="25200" vehsPerHour="44.46" departLane="0" departSpeed="max"/>
+    <flow id="f_jp_oe_h12" type="flota_general" route="r_jp_oe" begin="21600" end="25200" vehsPerHour="1081.29" departLane="best" departSpeed="max"/>
+    <flow id="f_jp_eo_h12" type="flota_general" route="r_jp_eo" begin="21600" end="25200" vehsPerHour="855.00" departLane="best" departSpeed="max"/>
+    <flow id="f_E_ns_h12" type="flota_general" route="r_E_ns" begin="21600" end="25200" vehsPerHour="266.49" departLane="best"/>
+    <flow id="f_C_sn_h12" type="flota_general" route="r_C_sn" begin="21600" end="25200" vehsPerHour="434.32" departLane="best"/>
+    <flow id="f_C_ns_h12" type="flota_general" route="r_C_ns" begin="21600" end="25200" vehsPerHour="314.94" departLane="best"/>
+    <flow id="f_A_sn_h12" type="flota_general" route="r_A_sn" begin="21600" end="25200" vehsPerHour="668.18" departLane="best"/>
+    <flow id="f_A_ns_h12" type="flota_general" route="r_A_ns" begin="21600" end="25200" vehsPerHour="484.53" departLane="best"/>
+    <flow id="f_B_sn_h12" type="flota_general" route="r_B_sn" begin="21600" end="25200" vehsPerHour="334.09" departLane="best"/>
+    <flow id="f_B_ns_h12" type="flota_general" route="r_B_ns" begin="21600" end="25200" vehsPerHour="242.26" departLane="best"/>
+    <flow id="f_D_sn_h12" type="flota_general" route="r_D_sn" begin="21600" end="25200" vehsPerHour="300.68" departLane="best"/>
+    <flow id="f_D_ns_h12" type="flota_general" route="r_D_ns" begin="21600" end="25200" vehsPerHour="218.04" departLane="best"/>
+    <flow id="f_cr_oe_h13" type="bus_corredor_rojo" route="r_jp_oe" begin="25200" end="28800" vehsPerHour="44.56" departLane="0" departSpeed="max"/>
+    <flow id="f_cr_eo_h13" type="bus_corredor_rojo" route="r_jp_eo" begin="25200" end="28800" vehsPerHour="46.81" departLane="0" departSpeed="max"/>
+    <flow id="f_jp_oe_h13" type="flota_general" route="r_jp_oe" begin="25200" end="28800" vehsPerHour="1121.13" departLane="best" departSpeed="max"/>
+    <flow id="f_jp_eo_h13" type="flota_general" route="r_jp_eo" begin="25200" end="28800" vehsPerHour="886.50" departLane="best" departSpeed="max"/>
+    <flow id="f_E_ns_h13" type="flota_general" route="r_E_ns" begin="25200" end="28800" vehsPerHour="276.31" departLane="best"/>
+    <flow id="f_C_sn_h13" type="flota_general" route="r_C_sn" begin="25200" end="28800" vehsPerHour="450.32" departLane="best"/>
+    <flow id="f_C_ns_h13" type="flota_general" route="r_C_ns" begin="25200" end="28800" vehsPerHour="326.55" departLane="best"/>
+    <flow id="f_A_sn_h13" type="flota_general" route="r_A_sn" begin="25200" end="28800" vehsPerHour="692.80" departLane="best"/>
+    <flow id="f_A_ns_h13" type="flota_general" route="r_A_ns" begin="25200" end="28800" vehsPerHour="502.38" departLane="best"/>
+    <flow id="f_B_sn_h13" type="flota_general" route="r_B_sn" begin="25200" end="28800" vehsPerHour="346.40" departLane="best"/>
+    <flow id="f_B_ns_h13" type="flota_general" route="r_B_ns" begin="25200" end="28800" vehsPerHour="251.19" departLane="best"/>
+    <flow id="f_D_sn_h13" type="flota_general" route="r_D_sn" begin="25200" end="28800" vehsPerHour="311.76" departLane="best"/>
+    <flow id="f_D_ns_h13" type="flota_general" route="r_D_ns" begin="25200" end="28800" vehsPerHour="226.07" departLane="best"/>
+    <flow id="f_cr_oe_h14" type="bus_corredor_rojo" route="r_jp_oe" begin="28800" end="32400" vehsPerHour="49.31" departLane="0" departSpeed="max"/>
+    <flow id="f_cr_eo_h14" type="bus_corredor_rojo" route="r_jp_eo" begin="28800" end="32400" vehsPerHour="49.12" departLane="0" departSpeed="max"/>
+    <flow id="f_jp_oe_h14" type="flota_general" route="r_jp_oe" begin="28800" end="32400" vehsPerHour="1206.49" departLane="best" departSpeed="max"/>
+    <flow id="f_jp_eo_h14" type="flota_general" route="r_jp_eo" begin="28800" end="32400" vehsPerHour="954.00" departLane="best" departSpeed="max"/>
+    <flow id="f_E_ns_h14" type="flota_general" route="r_E_ns" begin="28800" end="32400" vehsPerHour="297.35" departLane="best"/>
+    <flow id="f_C_sn_h14" type="flota_general" route="r_C_sn" begin="28800" end="32400" vehsPerHour="484.61" departLane="best"/>
+    <flow id="f_C_ns_h14" type="flota_general" route="r_C_ns" begin="28800" end="32400" vehsPerHour="351.41" departLane="best"/>
+    <flow id="f_A_sn_h14" type="flota_general" route="r_A_sn" begin="28800" end="32400" vehsPerHour="745.55" departLane="best"/>
+    <flow id="f_A_ns_h14" type="flota_general" route="r_A_ns" begin="28800" end="32400" vehsPerHour="540.63" departLane="best"/>
+    <flow id="f_B_sn_h14" type="flota_general" route="r_B_sn" begin="28800" end="32400" vehsPerHour="372.78" departLane="best"/>
+    <flow id="f_B_ns_h14" type="flota_general" route="r_B_ns" begin="28800" end="32400" vehsPerHour="270.32" departLane="best"/>
+    <flow id="f_D_sn_h14" type="flota_general" route="r_D_sn" begin="28800" end="32400" vehsPerHour="335.50" departLane="best"/>
+    <flow id="f_D_ns_h14" type="flota_general" route="r_D_ns" begin="28800" end="32400" vehsPerHour="243.28" departLane="best"/>
+    <flow id="f_cr_oe_h15" type="bus_corredor_rojo" route="r_jp_oe" begin="32400" end="36000" vehsPerHour="52.93" departLane="0" departSpeed="max"/>
+    <flow id="f_cr_eo_h15" type="bus_corredor_rojo" route="r_jp_eo" begin="32400" end="36000" vehsPerHour="58.90" departLane="0" departSpeed="max"/>
+    <flow id="f_jp_oe_h15" type="flota_general" route="r_jp_oe" begin="32400" end="36000" vehsPerHour="1371.53" departLane="best" departSpeed="max"/>
+    <flow id="f_jp_eo_h15" type="flota_general" route="r_jp_eo" begin="32400" end="36000" vehsPerHour="1084.50" departLane="best" departSpeed="max"/>
+    <flow id="f_E_ns_h15" type="flota_general" route="r_E_ns" begin="32400" end="36000" vehsPerHour="338.02" departLane="best"/>
+    <flow id="f_C_sn_h15" type="flota_general" route="r_C_sn" begin="32400" end="36000" vehsPerHour="550.90" departLane="best"/>
+    <flow id="f_C_ns_h15" type="flota_general" route="r_C_ns" begin="32400" end="36000" vehsPerHour="399.48" departLane="best"/>
+    <flow id="f_A_sn_h15" type="flota_general" route="r_A_sn" begin="32400" end="36000" vehsPerHour="847.54" departLane="best"/>
+    <flow id="f_A_ns_h15" type="flota_general" route="r_A_ns" begin="32400" end="36000" vehsPerHour="614.59" departLane="best"/>
+    <flow id="f_B_sn_h15" type="flota_general" route="r_B_sn" begin="32400" end="36000" vehsPerHour="423.77" departLane="best"/>
+    <flow id="f_B_ns_h15" type="flota_general" route="r_B_ns" begin="32400" end="36000" vehsPerHour="307.29" departLane="best"/>
+    <flow id="f_D_sn_h15" type="flota_general" route="r_D_sn" begin="32400" end="36000" vehsPerHour="381.39" departLane="best"/>
+    <flow id="f_D_ns_h15" type="flota_general" route="r_D_ns" begin="32400" end="36000" vehsPerHour="276.56" departLane="best"/>
+    <flow id="f_cr_oe_h16" type="bus_corredor_rojo" route="r_jp_oe" begin="36000" end="39600" vehsPerHour="59.41" departLane="0" departSpeed="max"/>
+    <flow id="f_cr_eo_h16" type="bus_corredor_rojo" route="r_jp_eo" begin="36000" end="39600" vehsPerHour="67.99" departLane="0" departSpeed="max"/>
+    <flow id="f_jp_oe_h16" type="flota_general" route="r_jp_oe" begin="36000" end="39600" vehsPerHour="1561.23" departLane="best" departSpeed="max"/>
+    <flow id="f_jp_eo_h16" type="flota_general" route="r_jp_eo" begin="36000" end="39600" vehsPerHour="1234.50" departLane="best" departSpeed="max"/>
+    <flow id="f_E_ns_h16" type="flota_general" route="r_E_ns" begin="36000" end="39600" vehsPerHour="384.78" departLane="best"/>
+    <flow id="f_C_sn_h16" type="flota_general" route="r_C_sn" begin="36000" end="39600" vehsPerHour="627.10" departLane="best"/>
+    <flow id="f_C_ns_h16" type="flota_general" route="r_C_ns" begin="36000" end="39600" vehsPerHour="454.73" departLane="best"/>
+    <flow id="f_A_sn_h16" type="flota_general" route="r_A_sn" begin="36000" end="39600" vehsPerHour="964.76" departLane="best"/>
+    <flow id="f_A_ns_h16" type="flota_general" route="r_A_ns" begin="36000" end="39600" vehsPerHour="699.59" departLane="best"/>
+    <flow id="f_B_sn_h16" type="flota_general" route="r_B_sn" begin="36000" end="39600" vehsPerHour="482.38" departLane="best"/>
+    <flow id="f_B_ns_h16" type="flota_general" route="r_B_ns" begin="36000" end="39600" vehsPerHour="349.80" departLane="best"/>
+    <flow id="f_D_sn_h16" type="flota_general" route="r_D_sn" begin="36000" end="39600" vehsPerHour="434.14" departLane="best"/>
+    <flow id="f_D_ns_h16" type="flota_general" route="r_D_ns" begin="36000" end="39600" vehsPerHour="314.82" departLane="best"/>
+    <flow id="f_cr_oe_h17" type="bus_corredor_rojo" route="r_jp_oe" begin="39600" end="43200" vehsPerHour="60.73" departLane="0" departSpeed="max"/>
+    <flow id="f_cr_eo_h17" type="bus_corredor_rojo" route="r_jp_eo" begin="39600" end="43200" vehsPerHour="56.25" departLane="0" departSpeed="max"/>
+    <flow id="f_jp_oe_h17" type="flota_general" route="r_jp_oe" begin="39600" end="43200" vehsPerHour="1434.13" departLane="best" departSpeed="max"/>
+    <flow id="f_jp_eo_h17" type="flota_general" route="r_jp_eo" begin="39600" end="43200" vehsPerHour="1134.00" departLane="best" departSpeed="max"/>
+    <flow id="f_E_ns_h17" type="flota_general" route="r_E_ns" begin="39600" end="43200" vehsPerHour="353.45" departLane="best"/>
+    <flow id="f_C_sn_h17" type="flota_general" route="r_C_sn" begin="39600" end="43200" vehsPerHour="576.04" departLane="best"/>
+    <flow id="f_C_ns_h17" type="flota_general" route="r_C_ns" begin="39600" end="43200" vehsPerHour="417.71" departLane="best"/>
+    <flow id="f_A_sn_h17" type="flota_general" route="r_A_sn" begin="39600" end="43200" vehsPerHour="886.22" departLane="best"/>
+    <flow id="f_A_ns_h17" type="flota_general" route="r_A_ns" begin="39600" end="43200" vehsPerHour="642.64" departLane="best"/>
+    <flow id="f_B_sn_h17" type="flota_general" route="r_B_sn" begin="39600" end="43200" vehsPerHour="443.11" departLane="best"/>
+    <flow id="f_B_ns_h17" type="flota_general" route="r_B_ns" begin="39600" end="43200" vehsPerHour="321.32" departLane="best"/>
+    <flow id="f_D_sn_h17" type="flota_general" route="r_D_sn" begin="39600" end="43200" vehsPerHour="398.80" departLane="best"/>
+    <flow id="f_D_ns_h17" type="flota_general" route="r_D_ns" begin="39600" end="43200" vehsPerHour="289.19" departLane="best"/>
+    <flow id="f_cr_oe_h18" type="bus_corredor_rojo" route="r_jp_oe" begin="43200" end="46800" vehsPerHour="51.10" departLane="0" departSpeed="max"/>
+    <flow id="f_cr_eo_h18" type="bus_corredor_rojo" route="r_jp_eo" begin="43200" end="46800" vehsPerHour="40.05" departLane="0" departSpeed="max"/>
+    <flow id="f_jp_oe_h18" type="flota_general" route="r_jp_oe" begin="43200" end="46800" vehsPerHour="1117.33" departLane="best" departSpeed="max"/>
+    <flow id="f_jp_eo_h18" type="flota_general" route="r_jp_eo" begin="43200" end="46800" vehsPerHour="883.50" departLane="best" departSpeed="max"/>
+    <flow id="f_E_ns_h18" type="flota_general" route="r_E_ns" begin="43200" end="46800" vehsPerHour="275.37" departLane="best"/>
+    <flow id="f_C_sn_h18" type="flota_general" route="r_C_sn" begin="43200" end="46800" vehsPerHour="448.80" departLane="best"/>
+    <flow id="f_C_ns_h18" type="flota_general" route="r_C_ns" begin="43200" end="46800" vehsPerHour="325.44" departLane="best"/>
+    <flow id="f_A_sn_h18" type="flota_general" route="r_A_sn" begin="43200" end="46800" vehsPerHour="690.46" departLane="best"/>
+    <flow id="f_A_ns_h18" type="flota_general" route="r_A_ns" begin="43200" end="46800" vehsPerHour="500.68" departLane="best"/>
+    <flow id="f_B_sn_h18" type="flota_general" route="r_B_sn" begin="43200" end="46800" vehsPerHour="345.23" departLane="best"/>
+    <flow id="f_B_ns_h18" type="flota_general" route="r_B_ns" begin="43200" end="46800" vehsPerHour="250.34" departLane="best"/>
+    <flow id="f_D_sn_h18" type="flota_general" route="r_D_sn" begin="43200" end="46800" vehsPerHour="310.70" departLane="best"/>
+    <flow id="f_D_ns_h18" type="flota_general" route="r_D_ns" begin="43200" end="46800" vehsPerHour="225.31" departLane="best"/>
+    <flow id="f_cr_oe_h19" type="bus_corredor_rojo" route="r_jp_oe" begin="46800" end="50400" vehsPerHour="47.03" departLane="0" departSpeed="max"/>
+    <flow id="f_cr_eo_h19" type="bus_corredor_rojo" route="r_jp_eo" begin="46800" end="50400" vehsPerHour="33.75" departLane="0" departSpeed="max"/>
+    <flow id="f_jp_oe_h19" type="flota_general" route="r_jp_oe" begin="46800" end="50400" vehsPerHour="990.23" departLane="best" departSpeed="max"/>
+    <flow id="f_jp_eo_h19" type="flota_general" route="r_jp_eo" begin="46800" end="50400" vehsPerHour="783.00" departLane="best" departSpeed="max"/>
+    <flow id="f_E_ns_h19" type="flota_general" route="r_E_ns" begin="46800" end="50400" vehsPerHour="244.05" departLane="best"/>
+    <flow id="f_C_sn_h19" type="flota_general" route="r_C_sn" begin="46800" end="50400" vehsPerHour="397.74" departLane="best"/>
+    <flow id="f_C_ns_h19" type="flota_general" route="r_C_ns" begin="46800" end="50400" vehsPerHour="288.42" departLane="best"/>
+    <flow id="f_A_sn_h19" type="flota_general" route="r_A_sn" begin="46800" end="50400" vehsPerHour="611.91" departLane="best"/>
+    <flow id="f_A_ns_h19" type="flota_general" route="r_A_ns" begin="46800" end="50400" vehsPerHour="443.73" departLane="best"/>
+    <flow id="f_B_sn_h19" type="flota_general" route="r_B_sn" begin="46800" end="50400" vehsPerHour="305.96" departLane="best"/>
+    <flow id="f_B_ns_h19" type="flota_general" route="r_B_ns" begin="46800" end="50400" vehsPerHour="221.86" departLane="best"/>
+    <flow id="f_D_sn_h19" type="flota_general" route="r_D_sn" begin="46800" end="50400" vehsPerHour="275.36" departLane="best"/>
+    <flow id="f_D_ns_h19" type="flota_general" route="r_D_ns" begin="46800" end="50400" vehsPerHour="199.68" departLane="best"/>
+    <flow id="f_cr_oe_h20" type="bus_corredor_rojo" route="r_jp_oe" begin="50400" end="54000" vehsPerHour="37.61" departLane="0" departSpeed="max"/>
+    <flow id="f_cr_eo_h20" type="bus_corredor_rojo" route="r_jp_eo" begin="50400" end="54000" vehsPerHour="24.59" departLane="0" departSpeed="max"/>
+    <flow id="f_jp_oe_h20" type="flota_general" route="r_jp_oe" begin="50400" end="54000" vehsPerHour="762.59" departLane="best" departSpeed="max"/>
+    <flow id="f_jp_eo_h20" type="flota_general" route="r_jp_eo" begin="50400" end="54000" vehsPerHour="603.00" departLane="best" departSpeed="max"/>
+    <flow id="f_E_ns_h20" type="flota_general" route="r_E_ns" begin="50400" end="54000" vehsPerHour="187.95" departLane="best"/>
+    <flow id="f_C_sn_h20" type="flota_general" route="r_C_sn" begin="50400" end="54000" vehsPerHour="306.31" departLane="best"/>
+    <flow id="f_C_ns_h20" type="flota_general" route="r_C_ns" begin="50400" end="54000" vehsPerHour="222.12" departLane="best"/>
+    <flow id="f_A_sn_h20" type="flota_general" route="r_A_sn" begin="50400" end="54000" vehsPerHour="471.24" departLane="best"/>
+    <flow id="f_A_ns_h20" type="flota_general" route="r_A_ns" begin="50400" end="54000" vehsPerHour="341.72" departLane="best"/>
+    <flow id="f_B_sn_h20" type="flota_general" route="r_B_sn" begin="50400" end="54000" vehsPerHour="235.62" departLane="best"/>
+    <flow id="f_B_ns_h20" type="flota_general" route="r_B_ns" begin="50400" end="54000" vehsPerHour="170.86" departLane="best"/>
+    <flow id="f_D_sn_h20" type="flota_general" route="r_D_sn" begin="50400" end="54000" vehsPerHour="212.06" departLane="best"/>
+    <flow id="f_D_ns_h20" type="flota_general" route="r_D_ns" begin="50400" end="54000" vehsPerHour="153.77" departLane="best"/>
+    <flow id="f_cr_oe_h21" type="bus_corredor_rojo" route="r_jp_oe" begin="54000" end="57600" vehsPerHour="22.55" departLane="0" departSpeed="max"/>
+    <flow id="f_cr_eo_h21" type="bus_corredor_rojo" route="r_jp_eo" begin="54000" end="57600" vehsPerHour="16.57" departLane="0" departSpeed="max"/>
+    <flow id="f_jp_oe_h21" type="flota_general" route="r_jp_oe" begin="54000" end="57600" vehsPerHour="479.94" departLane="best" departSpeed="max"/>
+    <flow id="f_jp_eo_h21" type="flota_general" route="r_jp_eo" begin="54000" end="57600" vehsPerHour="379.50" departLane="best" departSpeed="max"/>
+    <flow id="f_E_ns_h21" type="flota_general" route="r_E_ns" begin="54000" end="57600" vehsPerHour="118.28" departLane="best"/>
+    <flow id="f_C_sn_h21" type="flota_general" route="r_C_sn" begin="54000" end="57600" vehsPerHour="192.78" departLane="best"/>
+    <flow id="f_C_ns_h21" type="flota_general" route="r_C_ns" begin="54000" end="57600" vehsPerHour="139.79" departLane="best"/>
+    <flow id="f_A_sn_h21" type="flota_general" route="r_A_sn" begin="54000" end="57600" vehsPerHour="296.58" departLane="best"/>
+    <flow id="f_A_ns_h21" type="flota_general" route="r_A_ns" begin="54000" end="57600" vehsPerHour="215.06" departLane="best"/>
+    <flow id="f_B_sn_h21" type="flota_general" route="r_B_sn" begin="54000" end="57600" vehsPerHour="148.29" departLane="best"/>
+    <flow id="f_B_ns_h21" type="flota_general" route="r_B_ns" begin="54000" end="57600" vehsPerHour="107.53" departLane="best"/>
+    <flow id="f_D_sn_h21" type="flota_general" route="r_D_sn" begin="54000" end="57600" vehsPerHour="133.46" departLane="best"/>
+    <flow id="f_D_ns_h21" type="flota_general" route="r_D_ns" begin="54000" end="57600" vehsPerHour="96.78" departLane="best"/>
+</routes>

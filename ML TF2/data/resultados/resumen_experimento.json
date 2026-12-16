@@ -1,0 +1,132 @@
+{
+  "mapa": "OpenStreetMap real - Av. Javier Prado Este (Lima, Perú)",
+  "controlador": "MTLCS-JP (BPNN + GA/MPC + reacción 180 s + Onda Verde + prioridad Corredor Rojo 4x)",
+  "escenario": "perfil_diario_dos_picos",
+  "duracion_segundos": 57600,
+  "horario": "06:00 - 22:00",
+  "intersecciones": {
+    "E": "Avenida Circunvalación del Golf de los Incas",
+    "C": "Avenida Los Frutales",
+    "A": "Avenida La Molina",
+    "B": "Avenida Los Ingenieros",
+    "D": "Avenida Flora Tristán"
+  },
+  "iawr_promedio_fijo_s_veh": 12.07,
+  "iawr_promedio_mtlcs_s_veh": 10.63,
+  "reduccion_total_iawr_pct": 11.9,
+  "mape_prediccion_bpnn_pct": 11.08,
+  "iawr_por_interseccion": {
+    "E": {
+      "avenida": "Avenida Circunvalación del Golf de los Incas",
+      "fijo_s_veh": 6.75,
+      "mtlcs_s_veh": 10.7,
+      "reduccion_pct": -58.47
+    },
+    "C": {
+      "avenida": "Avenida Los Frutales",
+      "fijo_s_veh": 13.64,
+      "mtlcs_s_veh": 12.72,
+      "reduccion_pct": 6.77
+    },
+    "A": {
+      "avenida": "Avenida La Molina",
+      "fijo_s_veh": 5.37,
+      "mtlcs_s_veh": 5.2,
+      "reduccion_pct": 3.13
+    },
+    "B": {
+      "avenida": "Avenida Los Ingenieros",
+      "fijo_s_veh": 25.19,
+      "mtlcs_s_veh": 16.68,
+      "reduccion_pct": 33.77
+    },
+    "D": {
+      "avenida": "Avenida Flora Tristán",
+      "fijo_s_veh": 9.39,
+      "mtlcs_s_veh": 7.86,
+      "reduccion_pct": 16.27
+    }
+  },
+  "iawr_horario": [
+    {
+      "hora": "06:00",
+      "fijo_s_veh": 11.57,
+      "mtlcs_s_veh": 10.09
+    },
+    {
+      "hora": "07:00",
+      "fijo_s_veh": 13.92,
+      "mtlcs_s_veh": 13.66
+    },
+    {
+      "hora": "08:00",
+      "fijo_s_veh": 14.92,
+      "mtlcs_s_veh": 14.47
+    },
+    {
+      "hora": "09:00",
+      "fijo_s_veh": 13.5,
+      "mtlcs_s_veh": 13.66
+    },
+    {
+      "hora": "10:00",
+      "fijo_s_veh": 10.78,
+      "mtlcs_s_veh": 10.13
+    },
+    {
+      "hora": "11:00",
+      "fijo_s_veh": 10.93,
+      "mtlcs_s_veh": 8.54
+    },
+    {
+      "hora": "12:00",
+      "fijo_s_veh": 10.66,
+      "mtlcs_s_veh": 7.93
+    },
+    {
+      "hora": "13:00",
+      "fijo_s_veh": 10.4,
+      "mtlcs_s_veh": 8.61
+    },
+    {
+      "hora": "14:00",
+      "fijo_s_veh": 10.18,
+      "mtlcs_s_veh": 8.02
+    },
+    {
+      "hora": "15:00",
+      "fijo_s_veh": 9.79,
+      "mtlcs_s_veh": 7.06
+    },
+    {
+      "hora": "16:00",
+      "fijo_s_veh": 10.83,
+      "mtlcs_s_veh": 9.36
+    },
+    {
+      "hora": "17:00",
+      "fijo_s_veh": 13.96,
+      "mtlcs_s_veh": 13.81
+    },
+    {
+      "hora": "18:00",
+      "fijo_s_veh": 12.52,
+      "mtlcs_s_veh": 13.07
+    },
+    {
+      "hora": "19:00",
+      "fijo_s_veh": 10.96,
+      "mtlcs_s_veh": 9.92
+    },
+    {
+      "hora": "20:00",
+      "fijo_s_veh": 11.9,
+      "mtlcs_s_veh": 8.29
+    },
+    {
+      "hora": "21:00",
+      "fijo_s_veh": 12.44,
+      "mtlcs_s_veh": 9.58
+    }
+  ]
+}

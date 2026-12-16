@@ -1,0 +1,204 @@
+{
+  "metadata": {
+    "proyecto": "MTLCS - Control Predictivo de Semáforos (BPNN + GA + MPC)",
+    "articulo_base": "Dynamic Traffic Light Optimization and Control System using Model-Predictive Control Method (Chen, Chen & Hsiung)",
+    "interseccion_objetivo": "Av. Javier Prado Este con Av. La Molina (Lima, Perú)",
+    "nota_calibracion": "Calibrado con datos oficiales ATU 2026: Corredor Rojo (201, 204, 206, 209) y Aforo P09 Av. La Molina (mayo 2026, Hoja4)."
+  },
+  "simulacion": {
+    "duracion_segundos": 3600,
+    "step_length_segundos": 1.0,
+    "intervalo_recoleccion_segundos": 600,
+    "semilla_aleatoria": 42,
+    "usar_gui": false,
+    "archivo_sumocfg": "sumo_network/red_prueba.sumocfg",
+    "archivo_red": "sumo_network/red_prueba.net.xml",
+    "archivo_rutas": "sumo_network/red_prueba.rou.xml",
+    "red_corredor": {
+      "interseccion_objetivo": "A",
+      "intersecciones": [
+        "E",
+        "C",
+        "A",
+        "B",
+        "D"
+      ],
+      "longitud_cuadra_metros": 250,
+      "longitud_acceso_externo_metros": 200,
+      "carriles_av_principal_ew": 3,
+      "carriles_av_secundaria_ns": 2,
+      "velocidad_max_ew_ms": 16.67,
+      "velocidad_max_ns_ms": 13.89
+    },
+    "time_to_teleport_segundos": 300
+  },
+  "demanda_vehicular": {
+    "unidad": "vehiculos_por_hora",
+    "escenario_activo": "hora_punta",
+    "escenarios": {
+      "hora_punta": {
+        "descripcion": "Hora punta calibrada con ATU 2026 (Corredor Rojo 201/204/206/209 y aforo P09 Av. La Molina)",
+        "flujo_por_acceso_vph": {
+          "oeste_a_este": 1897.0,
+          "este_a_oeste": 1500,
+          "norte_a_sur": 850.0,
+          "sur_a_norte": 1172.0
+        },
+        "flujo_transversal_vecinos_vph": {
+          "E": 380,
+          "C": 440,
+          "B": 440,
+          "D": 380
+        }
+      },
+      "hora_valle": {
+        "descripcion": "Perfil típico de hora valle",
+        "flujo_por_acceso_vph": {
+          "oeste_a_este": 850,
+          "este_a_oeste": 800,
+          "norte_a_sur": 450,
+          "sur_a_norte": 500
+        },
+        "flujo_transversal_vecinos_vph": {
+          "E": 220,
+          "C": 260,
+          "B": 260,
+          "D": 220
+        }
+      },
+      "perfil_diario_dos_picos": {
+        "descripcion": "Curva horaria oficial 06:00–22:00 calibrada con ATU Corredor Rojo 2026 (rutas 201, 204, 206, 209)",
+        "hora_inicio": 6,
+        "hora_fin": 22,
+        "multiplicador_por_hora": {
+          "6": 1.0,
+          "7": 0.756,
+          "8": 0.6,
+          "9": 0.571,
+          "10": 0.507,
+          "11": 0.518,
+          "12": 0.57,
+          "13": 0.591,
+          "14": 0.636,
+          "15": 0.723,
+          "16": 0.823,
+          "17": 0.756,
+          "18": 0.589,
+          "19": 0.522,
+          "20": 0.402,
+          "21": 0.253
+        }
+      }
+    },
+    "distribucion_giros": {
+      "nota": "Giros a la izquierda reducidos en eje principal para reflejar restricciones/canalización en Av. Javier Prado.",
+      "oeste_a_este": {
+        "recto": 0.84,
+        "izquierda": 0.02,
+        "derecha": 0.14
+      },
+      "este_a_oeste": {
+        "recto": 0.84,
+        "izquierda": 0.02,
+        "derecha": 0.14
+      },
+      "norte_a_sur": {
+        "recto": 0.72,
+        "izquierda": 0.06,
+        "derecha": 0.22
+      },
+      "sur_a_norte": {
+        "recto": 0.72,
+        "izquierda": 0.06,
+        "derecha": 0.22
+      }
+    },
+    "composicion_flota": {
+      "auto": {
+        "proporcion": 0.842,
+        "length": 4.5,
+        "maxSpeed": 16.67,
+        "accel": 2.6,
+        "decel": 4.5
+      },
+      "bus": {
+        "proporcion": 0.053,
+        "length": 11.0,
+        "maxSpeed": 12.5,
+        "accel": 1.2,
+        "decel": 3.5
+      },
+      "carga": {
+        "proporcion": 0.039,
+        "length": 8.5,
+        "maxSpeed": 11.5,
+        "accel": 1.4,
+        "decel": 3.5
+      },
+      "moto": {
+        "proporcion": 0.066,
+        "length": 2.2,
+        "maxSpeed": 16.67,
+        "accel": 3.2,
+        "decel": 5.0
+      }
+    }
+  },
+  "semaforo_base": {
+    "ciclo_total_P_segundos": 120,
+    "verde_base_ew_segundos": 64,
+    "amarillo_ew_segundos": 4,
+    "todo_rojo_ew_segundos": 2,
+    "verde_base_ns_segundos": 44,
+    "amarillo_ns_segundos": 4,
+    "todo_rojo_ns_segundos": 2,
+    "limites_optimizacion": {
+      "GT_min_segundos": 20,
+      "GT_max_segundos": 85,
+      "L_diff_segundos": 10,
+      "TFP_segundos_por_vehiculo": 2.0
+    }
+  },
+  "bpnn": {
+    "num_inputs": 4,
+    "num_hidden": 6,
+    "num_outputs": 1,
+    "alpha_hidden_formula": 5,
+    "training_samples": 350,
+    "prediction_samples": 140,
+    "training_cycles": 60,
+    "learning_rate": 0.8,
+    "error_threshold": 0.005,
+    "intervalo_t_int_minutos": 10,
+    "reentrenamiento_T_train_dias": 7
+  },
+  "ga": {
+    "population_size": 100,
+    "crossover_rate": 0.8,
+    "crossover_points": 1,
+    "mutation_rate": 0.1,
+    "mutation_method": "uniform",
+    "selection_method": "roulette_wheel",
+    "retention_ratio": 0.3,
+    "replacement_ratio": 0.7,
+    "generations": 30,
+    "chromosome_bits_per_gene": 8,
+    "pesos_fitness": {
+      "w1": 0.4,
+      "w2": 0.35,
+      "w3": 0.17,
+      "w4": 0.08
+    }
+  },
+  "mpc": {
+    "horizonte_F": 4,
+    "peso_tiempo_actual_upd": 3,
+    "peso_tiempo_ref_upd": 1,
+    "normalizar_denominador_suma_pesos": true,
+    "nota_denominador": "En el artículo Ec. (13) figura sum(f) en el denominador; true usa sum(w_f) para un promedio ponderado exacto."
+  },
+  "metricas": {
+    "mape_objetivo_pct": 12.0,
+    "reduccion_iawr_objetivo_pct": 29.7
+  }
+}

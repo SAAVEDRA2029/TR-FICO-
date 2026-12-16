@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Escenario original del OSM Web Wizard (trafico aleatorio).
+     Sirve para ver el cruce y probar control_semaforo.py. -->
+<sumoConfiguration>
+    <input>
+        <net-file value="../red/red_cruce.net.xml.gz"/>
+        <route-files value="buses.trips.xml,motos.trips.xml,autos.trips.xml,peatones.rou.xml"/>
+        <additional-files value="../red/edificios.poly.xml.gz"/>
+    </input>
+    <processing>
+        <ignore-route-errors value="true"/>
+        <tls.actuated.jam-threshold value="30"/>
+    </processing>
+    <routing>
+        <device.rerouting.adaptation-steps value="18"/>
+        <device.rerouting.adaptation-interval value="10"/>
+    </routing>
+    <report>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+    <gui_only>
+        <gui-settings-file value="vista.view.xml"/>
+    </gui_only>
+</sumoConfiguration>
